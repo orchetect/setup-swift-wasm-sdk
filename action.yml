@@ -12,10 +12,10 @@ outputs:
     value: ${{ steps.sdk-info.outputs.id }}
   url:
     description: "SDK URL"
-    value: ${{ steps.sdk-info.outputs.platform }}
+    value: ${{ steps.sdk-info.outputs.url }}
   checksum:
     description: "SDK checksum"
-    value: ${{ steps.sdk-info.outputs.platform-short }}
+    value: ${{ steps.sdk-info.outputs.checksum }}
 
 runs:
   using: "composite"
