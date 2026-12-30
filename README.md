@@ -18,9 +18,11 @@ This action downloads the appropriate Swift WASM SDK for the version of Swift in
 
 The action outputs the following parameters:
 
-| Name | Description | Example                    |
-| ---- | ----------- | -------------------------- |
-| `id` | SDK ID      | `swift-6.3.3-RELEASE_wasm` |
+| Name       | Description      | Example                    |
+| ---------- | ---------------- | -------------------------- |
+| `id`       | SDK ID           | `swift-6.3.3-RELEASE_wasm` |
+| `url`      | SDK download URL | (URL string)               |
+| `checksum` | SDK checksum     | (checksum string)          |
 
 ## Usage
 
